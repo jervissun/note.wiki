@@ -132,5 +132,7 @@ make clean
 make  
 make install
 
+# Error & Debug
+[libavformat/cache.c:103:5: error: implicit declaration of function 'lseek64' [-Werror=implicit-function-declaration]](https://www.itstrike.cn/Question/7bdd5003-ff75-4e9e-8e08-481455a937f1.html)
 
 
