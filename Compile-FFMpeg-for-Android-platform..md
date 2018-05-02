@@ -1,5 +1,6 @@
 
 
+[FFmpeg之一编译ForAndroid](https://blog.csdn.net/xiaoru5127/article/details/51524795)
 
 ##-- Modify 4 lines with the number from 3565 to 3568 in the configure script in ffmpeg folder.
 #SLIBNAME_WITH_MAJOR='$(SLIBNAME).$(LIBMAJOR)'  
