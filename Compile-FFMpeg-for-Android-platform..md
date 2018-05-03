@@ -13,6 +13,48 @@ LIB_INSTALL_EXTRA_CMD='$$(RANLIB)"$(LIBDIR)/$(LIBNAME)"'
 SLIB_INSTALL_NAME='$(SLIBNAME_WITH_MAJOR)'  
 SLIB_INSTALL_LINKS='$(SLIBNAME)' 
 
+**Below script works in NDK r13b Linux version.**
+```bash
+#!/bin/bash
+## The path to the NDK.
+# export NDK=/root/android-ndk-r16b
+export NDK=/root/android-ndk-r13b
+
+## Version of the targeted NDK platform.
+#export SYSROOT=$NDK/platforms/android-14/arch-arm/
+export SYSROOT=$NDK/platforms/android-14/arch-arm
+
+## The cross-compile toolchain
+export TOOLCHAIN=$NDK/toolchains/arm-linux-androideabi-4.9/prebuilt/linux-x86_64
+
+## The cross-compile toolchain gcc
+export GCC=$TOOLCHAIN/bin/arm-linux-androideabi-gcc-4.9
+
+export PATH=$TOOLCHAIN/bin:$PATH
+
+## The CPU architecture.
+export CPU=arm
+
+## Where to install the compiled libraries and binaries.
+## We'll use the sub folder android in the current directory for this purpose.
+export PREFIX=./android/$CPU
+mkdir -p $PREFIX
+
+## --------------------------------
+export ADDI_CFLAGS="-marm"
+
+config_para()
+{
+./configure  --prefix=$PREFIX  --enable-shared  --disable-static  --disable-doc  --disable-ffmpeg  --disable-ffplay  --disable-ffprobe  --disable-avdevice  --disable-doc  --disable-symver  --cross-prefix=$TOOLCHAIN/bin/arm-linux-androideabi-  --target-os=linux  --arch=arm  --enable-cross-compile  --sysroot=$SYSROOT  --extra-cflags="-Os -fpic $ADDI_CFLAGS "  --extra-ldflags="$ADDI_LDFLAGS"  $ADDITIONAL_CONFIGURE_FLAG
+}
+#config_para
+
+make clean
+make
+make install
+
+```
+
 ------------- 
 Below is the script for compilation.
 Go to the ffmpeg-4.0 source folder, then run the script.
