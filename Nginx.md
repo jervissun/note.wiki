@@ -15,6 +15,26 @@ git clone https://github.com/arut/nginx-rtmp-module.git
 #### nginx编译参数
  ./configure --prefix=/opt/nginx --user=nginx --group=nginx --with-http_ssl_module --with-http_gzip_static_module --with-http_stub_status_module --with-pcre=/opt/software/pcre-8.35 --with-zlib=/opt/software/zlib-1.2.8 --with-openssl=/opt/software/openssl-1.0.1i --add-module=/opt/software/nginx-1.8.1/modules/nginx-rtmp-module  
 
+
+安装Nginx时报错
+
+./configure: error: the HTTP rewrite module requires the PCRE library.
+
+安装pcre-devel解决问题
+yum -y install pcre-devel
+
+ 
+
+错误提示：./configure: error: the HTTP cache module requires md5 functions
+ from OpenSSL library.   You can either disable the module by using
+ --without-http-cache option, or install the OpenSSL library into the system,
+ or build the OpenSSL library statically from the source with nginx by using
+ --with-http_ssl_module --with-openssl=<path> options.
+
+解决办法：
+
+yum -y install openssl openssl-devel
+
 ./configure --prefix=/opt/nginx --user=nginx --group=nginx --with-http_ssl_module --with-http_gzip_static_module --with-http_stub_status_module --with-pcre --with-zlib --with-openssl --add-module/root/nginx-rtmp-module  
 
 
