@@ -140,5 +140,34 @@ include vhosts/*.conf;
 }
 
 
+===  
+
+Not good quality:
+ffmpeg -i JiSuWoNiu.mp4 -acodec aac -strict experimental -ar 44100 -ac 2 -b:a 96k -b:v 800k -r 25 -s 768*326 -f flv rtmp://192.168.1.101/myapp/jswn
+
+Good quality, with the -re parameter:
+以本地文件为源，推流到NGINX：
+ffmpeg -re -i JiSuWoNiu.mp4 -acodec aac -ar 44100 -ac 2 -b:a 96k -b:v 800k -r 25 -s 768*326 -f flv rtmp://192.168.1.101:1935/myapp/jswn
+播放地址: VLC中打开串流：rtmp://192.168.1.101/myapp/jswn
+
+推流到HLS：
+ffmpeg -re -i JiSuWoNiu.mp4 -f flv rtmp://192.168.1.101:1935/hls/jswn
+播放地址：http://192.168.1.101/hls/jswn.m3u8
+
+
+本地文件推流到hls上：
+ffmpeg -re -i JiSuWoNiu.mp4 -f flv rtmp://192.168.1.101:1935/hls/jswn
+播放地址: http://192.168.1.101/hls/jswn.m3u8
+
+
+使用ffmpeg推流到nginx
+推一个本地的mp4到上面配置的myapp上：
+ffmpeg -re -i /tmp/ffmpeg_test.mp4 -vcodec copy -acodec copy -f flv "rtmp://192.168.1.101:1935/myapp/test1"
+流播放地址为(10.0.0.6是我本地的IP)：rtmp://10.0.0.6:1935/myapp/test1
+
+推一个本地的mp4到hls上:
+ffmpeg -re -i /tmp/JiSuWoNiu.mp4 -vcodec copy -acodec copy -f flv "rtmp://192.168.1.101:1935/hls/jswn"
+流播放地址为： http://10.0.0.6/hls/jiswn.m3u8
+
 
 
