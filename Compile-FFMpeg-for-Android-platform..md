@@ -1,4 +1,7 @@
 
+1. [在Android下编译ffmpeg+x264+libfdk-aac的常见问题和解决方法](https://blog.csdn.net/x5_miao/article/details/72629448)  
+
+
 
 [FFmpeg之一编译ForAndroid](https://blog.csdn.net/xiaoru5127/article/details/51524795)
 
