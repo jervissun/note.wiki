@@ -3,7 +3,7 @@
 1. [Compile FFMPEG with x264 supported](https://www.jianshu.com/p/8cad10df3470)   
 1. [Blog of MaBeiJianXi](https://blog.csdn.net/mabeijianxi)  
 1. [编译Android下可执行命令的FFmpeg](https://blog.csdn.net/mabeijianxi/article/details/72904694)  
-
+1. [Android最简单的基于FFmpeg的例子(三)---编译FFmpeg成一个SO库](http://www.ihubin.com/blog/android-ffmpeg-demo-3/)  
 
 [FFmpeg之一编译ForAndroid](https://blog.csdn.net/xiaoru5127/article/details/51524795)
 
