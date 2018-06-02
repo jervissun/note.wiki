@@ -6,7 +6,8 @@
 1. [编译Android下可执行命令的FFmpeg](https://blog.csdn.net/mabeijianxi/article/details/72904694)  
 1. [Android最简单的基于FFmpeg的例子(三)---编译FFmpeg成一个SO库](http://www.ihubin.com/blog/android-ffmpeg-demo-3/)  
 1. [Android平台下编译FFmpeg用于视频压缩处理](https://blog.csdn.net/tijjyire/article/details/78287790?locationNum=2&fps=1)  
-[FFmpeg之一编译ForAndroid](https://blog.csdn.net/xiaoru5127/article/details/51524795)
+[FFmpeg之一编译ForAndroid](https://blog.csdn.net/xiaoru5127/article/details/51524795)  
+1. [linux下ffmpeg库 ARM交叉编译](https://blog.csdn.net/tgww88/article/details/51393570)  
 
 ##-- Modify 4 lines with the number from 3565 to 3568 in the configure script in ffmpeg folder.
 #SLIBNAME_WITH_MAJOR='$(SLIBNAME).$(LIBMAJOR)'  
