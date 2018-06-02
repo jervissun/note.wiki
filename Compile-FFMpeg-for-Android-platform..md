@@ -8,6 +8,7 @@
 1. [Android平台下编译FFmpeg用于视频压缩处理](https://blog.csdn.net/tijjyire/article/details/78287790?locationNum=2&fps=1)  
 [FFmpeg之一编译ForAndroid](https://blog.csdn.net/xiaoru5127/article/details/51524795)  
 1. [linux下ffmpeg库 ARM交叉编译](https://blog.csdn.net/tgww88/article/details/51393570)  
+1. [ffmpeg ./configure参数说明](http://www.cnblogs.com/azraelly/archive/2012/12/31/2840541.html)  
 
 ##-- Modify 4 lines with the number from 3565 to 3568 in the configure script in ffmpeg folder.
 #SLIBNAME_WITH_MAJOR='$(SLIBNAME).$(LIBMAJOR)'  
