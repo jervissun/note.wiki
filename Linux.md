@@ -2,5 +2,6 @@
 
 # SSH
 1. [CentOS 7 SSH使用证书登录](https://blog.csdn.net/long690276759/article/details/53535464)  
+1. [Ssh 证书验证登录](https://www.cnblogs.com/alex-note/p/6844117.html)  
 1. [HowTo: Configure Linux To Track and Log Failed Login Attempt Records](https://www.cyberciti.biz/tips/rhel-centos-fedora-linux-log-failed-login.html)  
 1. [There were X failed login attempts since the last successful login](http://www.cnblogs.com/lizhaoxian/p/4860913.html)  
