@@ -5,3 +5,14 @@
 1. [Ssh 证书验证登录](https://www.cnblogs.com/alex-note/p/6844117.html)  
 1. [HowTo: Configure Linux To Track and Log Failed Login Attempt Records](https://www.cyberciti.biz/tips/rhel-centos-fedora-linux-log-failed-login.html)  
 1. [There were X failed login attempts since the last successful login](http://www.cnblogs.com/lizhaoxian/p/4860913.html)  
+
+
+# My own practice
+To make a file system on the usb stick using ext4:
+```bash
+mke2fs -t ext4 -L "eric_sdb1" -O ^has_journal /dev/sdb1
+```
+To check the file system information of a partition:
+```bash
+file -s /dev/sdb1
+```
