@@ -7,6 +7,9 @@
 # Git  
 1. [如何构建你自己的 Git 服务器](https://www.oschina.net/translate/howt-to-build-your-own-git-server?cmp)  
 
+# Gitlab
+1. [gitlab 管理代码做code review](gitlab 管理代码做code review)  
+
 
 # Gitblit  
 
