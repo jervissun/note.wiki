@@ -8,7 +8,8 @@
 1. [如何构建你自己的 Git 服务器](https://www.oschina.net/translate/howt-to-build-your-own-git-server?cmp)  
 
 # Gitlab
-1. [gitlab 管理代码做code review](gitlab 管理代码做code review)  
+1. [gitlab 管理代码做code review](https://blog.csdn.net/xc2430939709/article/details/55522751)  
+1. [gitlab仓库存储位置的修改方法](https://blog.whsir.com/post-1490.html)  
 
 
 # Gitblit  
