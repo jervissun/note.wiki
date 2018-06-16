@@ -6,6 +6,7 @@
 1. [HowTo: Configure Linux To Track and Log Failed Login Attempt Records](https://www.cyberciti.biz/tips/rhel-centos-fedora-linux-log-failed-login.html)  
 1. [There were X failed login attempts since the last successful login](http://www.cnblogs.com/lizhaoxian/p/4860913.html)  
 1. [Kickstart 全自动安装部署RHEL 7.0](https://www.linuxidc.com/Linux/2015-09/123312.htm)  
+1. [kickstart配置文件详解和system-config-kickstart](https://blog.csdn.net/taiyang1987912/article/details/42176709)  
 1. [Kickstart配置文件超详细解析](https://www.linuxidc.com/Linux/2017-08/146168.htm)  
 
 
